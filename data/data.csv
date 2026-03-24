@@ -1,0 +1,261 @@
+Query,Category,Response
+"I was charged twice this month, can you check?",Billing,We have reviewed your billing concern. Please allow 3–5 business days for adjustments to reflect in your account.
+why is my bill higher than usual?,Billing,Your invoice reflects recent usage and applicable taxes. You can view a detailed breakdown in your billing dashboard.
+refund not received yet,Billing,Refunds are processed within 5–7 business days. Please check with your bank if the delay persists.
+Need invoice copy for last month,Billing,You can download your invoice anytime from the billing section of your account portal.
+extra deduction from my card???,Billing,We have reviewed your billing concern. Please allow 3–5 business days for adjustments to reflect in your account.
+my payment failed but money deducted,Billing,Refunds are processed within 5–7 business days. Please check with your bank if the delay persists.
+how to change payment method?,Billing,You can update your payment method securely under account settings in the billing section.
+charged after cancelling subscription,Billing,We have reviewed your billing concern. Please allow 3–5 business days for adjustments to reflect in your account.
+pls send GST invoice,Billing,You can download your invoice anytime from the billing section of your account portal.
+Why auto debit happening?,Billing,You can update your payment method securely under account settings in the billing section.
+bill showing wrong usage,Billing,Your invoice reflects recent usage and applicable taxes. You can view a detailed breakdown in your billing dashboard.
+i need refund asap,Billing,Refunds are processed within 5–7 business days. Please check with your bank if the delay persists.
+subscription cost changed suddenly?,Billing,Your invoice reflects recent usage and applicable taxes. You can view a detailed breakdown in your billing dashboard.
+invoice missing some charges,Billing,You can download your invoice anytime from the billing section of your account portal.
+card charged but service not active,Billing,Refunds are processed within 5–7 business days. Please check with your bank if the delay persists.
+Can I switch to annual plan?,Billing,You can update your payment method securely under account settings in the billing section.
+unexpected fee added,Billing,Your invoice reflects recent usage and applicable taxes. You can view a detailed breakdown in your billing dashboard.
+payment declined again,Billing,You can update your payment method securely under account settings in the billing section.
+Where to see payment history?,Billing,You can download your invoice anytime from the billing section of your account portal.
+amount debited twice,Billing,We have reviewed your billing concern. Please allow 3–5 business days for adjustments to reflect in your account.
+system not loading properly,Technical,"Please clear your browser cache and cookies, then try again. If the issue persists, contact support."
+app keeps crashing,Technical,We recommend reinstalling the application and ensuring your device meets the minimum requirements.
+cant login to account,Technical,Try resetting your password using the ‘Forgot Password’ option. Ensure correct credentials are used.
+error 500 showing,Technical,This appears to be a temporary server issue. Please try again after some time.
+website very slow today,Technical,"Please clear your browser cache and cookies, then try again. If the issue persists, contact support."
+login page stuck loading,Technical,Try resetting your password using the ‘Forgot Password’ option. Ensure correct credentials are used.
+mobile app not opening,Technical,We recommend reinstalling the application and ensuring your device meets the minimum requirements.
+getting unknown error,Technical,This appears to be a temporary server issue. Please try again after some time.
+dashboard not visible,Technical,"Please clear your browser cache and cookies, then try again. If the issue persists, contact support."
+forgot password link not working,Technical,Try resetting your password using the ‘Forgot Password’ option. Ensure correct credentials are used.
+page freezing frequently,Technical,"Please clear your browser cache and cookies, then try again. If the issue persists, contact support."
+unable to upload files,Technical,We recommend reinstalling the application and ensuring your device meets the minimum requirements.
+server down??,Technical,This appears to be a temporary server issue. Please try again after some time.
+my screen goes blank after login,Technical,"Please clear your browser cache and cookies, then try again. If the issue persists, contact support."
+app update causing issues,Technical,We recommend reinstalling the application and ensuring your device meets the minimum requirements.
+invalid credentials error,Technical,Try resetting your password using the ‘Forgot Password’ option. Ensure correct credentials are used.
+cannot access dashboard,Technical,"Please clear your browser cache and cookies, then try again. If the issue persists, contact support."
+unexpected logout happening,Technical,Try resetting your password using the ‘Forgot Password’ option. Ensure correct credentials are used.
+file download not working,Technical,We recommend reinstalling the application and ensuring your device meets the minimum requirements.
+api returning errors,Technical,This appears to be a temporary server issue. Please try again after some time.
+what are your working hours?,General,Our support team is available 24/7 to assist you with any queries.
+how to contact support?,General,"You can reach us via chat, email, or phone through the support section on our website."
+where is your office located?,General,Our headquarters details are available on the ‘Contact Us’ page of our website.
+do you have mobile app?,General,"Yes, our mobile app is available on both Android and iOS platforms."
+how to create account?,General,You can sign up easily by clicking on the ‘Register’ button and following the instructions.
+Is service available in India?,General,Our support team is available 24/7 to assist you with any queries.
+how to upgrade plan?,General,You can sign up easily by clicking on the ‘Register’ button and following the instructions.
+can I use on multiple devices?,General,"Yes, our mobile app is available on both Android and iOS platforms."
+support email id?,General,"You can reach us via chat, email, or phone through the support section on our website."
+company address pls,General,Our headquarters details are available on the ‘Contact Us’ page of our website.
+how to download app?,General,"Yes, our mobile app is available on both Android and iOS platforms."
+what services do you offer?,General,Our support team is available 24/7 to assist you with any queries.
+need help section link,General,"You can reach us via chat, email, or phone through the support section on our website."
+registration process confusing,General,You can sign up easily by clicking on the ‘Register’ button and following the instructions.
+where to find documentation?,General,Our headquarters details are available on the ‘Contact Us’ page of our website.
+can i talk to agent?,General,"You can reach us via chat, email, or phone through the support section on our website."
+is app free?,General,"Yes, our mobile app is available on both Android and iOS platforms."
+how long support available?,General,Our support team is available 24/7 to assist you with any queries.
+account signup failed?,General,You can sign up easily by clicking on the ‘Register’ button and following the instructions.
+where to find contact details?,General,Our headquarters details are available on the ‘Contact Us’ page of our website.
+this service is terrible!,Complaint,We apologize for the inconvenience caused. Your feedback has been recorded and will be addressed promptly.
+very disappointed with support,Complaint,We regret the inconvenience. Our team will look into this issue and get back to you shortly.
+your app is useless,Complaint,We sincerely apologize for your experience. Please provide more details so we can assist you better.
+no response from your team,Complaint,We regret the inconvenience. Our team will look into this issue and get back to you shortly.
+worst experience ever,Complaint,We apologize for the inconvenience caused. Your feedback has been recorded and will be addressed promptly.
+im really frustrated now,Complaint,We sincerely apologize for your experience. Please provide more details so we can assist you better.
+service quality going down,Complaint,We regret the inconvenience. Our team will look into this issue and get back to you shortly.
+no one helping me here,Complaint,We sincerely apologize for your experience. Please provide more details so we can assist you better.
+this is unacceptable,Complaint,We apologize for the inconvenience caused. Your feedback has been recorded and will be addressed promptly.
+delay in resolution again,Complaint,We regret the inconvenience. Our team will look into this issue and get back to you shortly.
+support team not responding properly,Complaint,We sincerely apologize for your experience. Please provide more details so we can assist you better.
+im angry about this issue,Complaint,We apologize for the inconvenience caused. Your feedback has been recorded and will be addressed promptly.
+problem still not fixed!,Complaint,We regret the inconvenience. Our team will look into this issue and get back to you shortly.
+bad customer service,Complaint,We sincerely apologize for your experience. Please provide more details so we can assist you better.
+no proper update given,Complaint,We apologize for the inconvenience caused. Your feedback has been recorded and will be addressed promptly.
+repeated issues happening,Complaint,We regret the inconvenience. Our team will look into this issue and get back to you shortly.
+very poor experience overall,Complaint,We sincerely apologize for your experience. Please provide more details so we can assist you better.
+unsatisfied with your product,Complaint,We apologize for the inconvenience caused. Your feedback has been recorded and will be addressed promptly.
+no accountability from team,Complaint,We regret the inconvenience. Our team will look into this issue and get back to you shortly.
+this needs urgent attention,Complaint,We sincerely apologize for your experience. Please provide more details so we can assist you better.
+charged twice for same service,Billing,We have reviewed your billing concern. Please allow 3–5 business days for adjustments to reflect in your account.
+why extra amount deducted?,Billing,Your invoice reflects recent usage and applicable taxes. You can view a detailed breakdown in your billing dashboard.
+refund still not processed,Billing,Refunds are processed within 5–7 business days. Please check with your bank if the delay persists.
+need invoice urgently,Billing,You can download your invoice anytime from the billing section of your account portal.
+payment failed but amount gone,Billing,Refunds are processed within 5–7 business days. Please check with your bank if the delay persists.
+how to change my billing card?,Billing,You can update your payment method securely under account settings in the billing section.
+unexpected charges in bill,Billing,Your invoice reflects recent usage and applicable taxes. You can view a detailed breakdown in your billing dashboard.
+auto debit issue pls help,Billing,You can update your payment method securely under account settings in the billing section.
+invoice not showing GST,Billing,You can download your invoice anytime from the billing section of your account portal.
+double payment deducted!!!,Billing,We have reviewed your billing concern. Please allow 3–5 business days for adjustments to reflect in your account.
+why billing amount increased?,Billing,Your invoice reflects recent usage and applicable taxes. You can view a detailed breakdown in your billing dashboard.
+money deducted but service inactive,Billing,Refunds are processed within 5–7 business days. Please check with your bank if the delay persists.
+need last 3 months invoice,Billing,You can download your invoice anytime from the billing section of your account portal.
+card details update needed,Billing,You can update your payment method securely under account settings in the billing section.
+wrong billing amount shown,Billing,We have reviewed your billing concern. Please allow 3–5 business days for adjustments to reflect in your account.
+app not responding,Technical,"Please clear your browser cache and cookies, then try again. If the issue persists, contact support."
+login issue again,Technical,Try resetting your password using the ‘Forgot Password’ option. Ensure correct credentials are used.
+error 404 showing,Technical,This appears to be a temporary server issue. Please try again after some time.
+mobile app crashing frequently,Technical,We recommend reinstalling the application and ensuring your device meets the minimum requirements.
+page not loading properly,Technical,"Please clear your browser cache and cookies, then try again. If the issue persists, contact support."
+forgot password not working,Technical,Try resetting your password using the ‘Forgot Password’ option. Ensure correct credentials are used.
+server down today?,Technical,This appears to be a temporary server issue. Please try again after some time.
+unable to install app,Technical,We recommend reinstalling the application and ensuring your device meets the minimum requirements.
+dashboard not opening,Technical,"Please clear your browser cache and cookies, then try again. If the issue persists, contact support."
+invalid login credentials error,Technical,Try resetting your password using the ‘Forgot Password’ option. Ensure correct credentials are used.
+system very slow today,Technical,"Please clear your browser cache and cookies, then try again. If the issue persists, contact support."
+api giving error response,Technical,This appears to be a temporary server issue. Please try again after some time.
+file upload failing,Technical,We recommend reinstalling the application and ensuring your device meets the minimum requirements.
+session expired quickly,Technical,Try resetting your password using the ‘Forgot Password’ option. Ensure correct credentials are used.
+screen blank after login,Technical,"Please clear your browser cache and cookies, then try again. If the issue persists, contact support."
+what is your support timing?,General,Our support team is available 24/7 to assist you with any queries.
+how can i reach support team?,General,"You can reach us via chat, email, or phone through the support section on our website."
+company address details pls,General,Our headquarters details are available on the ‘Contact Us’ page of our website.
+is there any mobile app?,General,"Yes, our mobile app is available on both Android and iOS platforms."
+how to create new account?,General,You can sign up easily by clicking on the ‘Register’ button and following the instructions.
+do you offer 24/7 support?,General,Our support team is available 24/7 to assist you with any queries.
+how to contact customer care?,General,"You can reach us via chat, email, or phone through the support section on our website."
+office location needed,General,Our headquarters details are available on the ‘Contact Us’ page of our website.
+can i download app?,General,"Yes, our mobile app is available on both Android and iOS platforms."
+signup process help,General,You can sign up easily by clicking on the ‘Register’ button and following the instructions.
+support email id pls,General,"You can reach us via chat, email, or phone through the support section on our website."
+where is head office?,General,Our headquarters details are available on the ‘Contact Us’ page of our website.
+is mobile app free?,General,"Yes, our mobile app is available on both Android and iOS platforms."
+how to register account?,General,You can sign up easily by clicking on the ‘Register’ button and following the instructions.
+need support urgently,General,Our support team is available 24/7 to assist you with any queries.
+very bad experience,Complaint,We apologize for the inconvenience caused. Your feedback has been recorded and will be addressed promptly.
+support team not helping,Complaint,We regret the inconvenience. Our team will look into this issue and get back to you shortly.
+this app is frustrating,Complaint,We sincerely apologize for your experience. Please provide more details so we can assist you better.
+no response from your side,Complaint,We regret the inconvenience. Our team will look into this issue and get back to you shortly.
+worst service ever,Complaint,We apologize for the inconvenience caused. Your feedback has been recorded and will be addressed promptly.
+im really upset with this,Complaint,We sincerely apologize for your experience. Please provide more details so we can assist you better.
+service getting worse,Complaint,We regret the inconvenience. Our team will look into this issue and get back to you shortly.
+no proper reply received,Complaint,We sincerely apologize for your experience. Please provide more details so we can assist you better.
+very disappointed,Complaint,We apologize for the inconvenience caused. Your feedback has been recorded and will be addressed promptly.
+issue not resolved yet,Complaint,We regret the inconvenience. Our team will look into this issue and get back to you shortly.
+bad support service,Complaint,We sincerely apologize for your experience. Please provide more details so we can assist you better.
+this is unacceptable service,Complaint,We apologize for the inconvenience caused. Your feedback has been recorded and will be addressed promptly.
+still waiting for solution,Complaint,We regret the inconvenience. Our team will look into this issue and get back to you shortly.
+very poor support,Complaint,We sincerely apologize for your experience. Please provide more details so we can assist you better.
+need immediate action,Complaint,We apologize for the inconvenience caused. Your feedback has been recorded and will be addressed promptly.
+charged for service I didn't use,Billing,We have reviewed your billing concern. Please allow 3–5 business days for adjustments to reflect in your account.
+bill amount seems incorrect,Billing,Your invoice reflects recent usage and applicable taxes. You can view a detailed breakdown in your billing dashboard.
+refund request still pending,Billing,Refunds are processed within 5–7 business days. Please check with your bank if the delay persists.
+download invoice option not visible,Billing,You can download your invoice anytime from the billing section of your account portal.
+payment deducted twice accidentally,Billing,We have reviewed your billing concern. Please allow 3–5 business days for adjustments to reflect in your account.
+how do I update my card details?,Billing,You can update your payment method securely under account settings in the billing section.
+unexpected billing charges applied,Billing,Your invoice reflects recent usage and applicable taxes. You can view a detailed breakdown in your billing dashboard.
+auto debit should be stopped,Billing,You can update your payment method securely under account settings in the billing section.
+invoice missing details,Billing,You can download your invoice anytime from the billing section of your account portal.
+amount deducted but not reflected,Billing,We have reviewed your billing concern. Please allow 3–5 business days for adjustments to reflect in your account.
+why is my subscription cost higher?,Billing,Your invoice reflects recent usage and applicable taxes. You can view a detailed breakdown in your billing dashboard.
+refund not credited yet to account,Billing,Refunds are processed within 5–7 business days. Please check with your bank if the delay persists.
+need invoice copy urgently for audit,Billing,You can download your invoice anytime from the billing section of your account portal.
+change billing method immediately,Billing,You can update your payment method securely under account settings in the billing section.
+billing mismatch found,Billing,We have reviewed your billing concern. Please allow 3–5 business days for adjustments to reflect in your account.
+application freezes suddenly,Technical,"Please clear your browser cache and cookies, then try again. If the issue persists, contact support."
+unable to login even after correct password,Technical,Try resetting your password using the ‘Forgot Password’ option. Ensure correct credentials are used.
+error code 503 appearing,Technical,This appears to be a temporary server issue. Please try again after some time.
+mobile app crashing after update,Technical,We recommend reinstalling the application and ensuring your device meets the minimum requirements.
+site not loading on chrome browser,Technical,"Please clear your browser cache and cookies, then try again. If the issue persists, contact support."
+password reset email not received,Technical,Try resetting your password using the ‘Forgot Password’ option. Ensure correct credentials are used.
+is your server down right now?,Technical,This appears to be a temporary server issue. Please try again after some time.
+app installation failed on my phone,Technical,We recommend reinstalling the application and ensuring your device meets the minimum requirements.
+dashboard showing blank page,Technical,"Please clear your browser cache and cookies, then try again. If the issue persists, contact support."
+login error keeps coming,Technical,Try resetting your password using the ‘Forgot Password’ option. Ensure correct credentials are used.
+system running very slow today,Technical,"Please clear your browser cache and cookies, then try again. If the issue persists, contact support."
+api endpoint failing,Technical,This appears to be a temporary server issue. Please try again after some time.
+file upload option not working,Technical,We recommend reinstalling the application and ensuring your device meets the minimum requirements.
+getting logged out automatically,Technical,Try resetting your password using the ‘Forgot Password’ option. Ensure correct credentials are used.
+after login page turns white,Technical,"Please clear your browser cache and cookies, then try again. If the issue persists, contact support."
+what time is support available?,General,Our support team is available 24/7 to assist you with any queries.
+how to reach your support team?,General,"You can reach us via chat, email, or phone through the support section on our website."
+please share your office address,General,Our headquarters details are available on the ‘Contact Us’ page of our website.
+is your app available for ios?,General,"Yes, our mobile app is available on both Android and iOS platforms."
+steps to create account?,General,You can sign up easily by clicking on the ‘Register’ button and following the instructions.
+do you provide 24/7 assistance?,General,Our support team is available 24/7 to assist you with any queries.
+customer support contact details?,General,"You can reach us via chat, email, or phone through the support section on our website."
+where is your main office located?,General,Our headquarters details are available on the ‘Contact Us’ page of our website.
+can I install your app?,General,"Yes, our mobile app is available on both Android and iOS platforms."
+account registration help needed,General,You can sign up easily by clicking on the ‘Register’ button and following the instructions.
+need support contact email,General,"You can reach us via chat, email, or phone through the support section on our website."
+head office address please,General,Our headquarters details are available on the ‘Contact Us’ page of our website.
+is app available for free download?,General,"Yes, our mobile app is available on both Android and iOS platforms."
+how do I register?,General,You can sign up easily by clicking on the ‘Register’ button and following the instructions.
+support team availability?,General,Our support team is available 24/7 to assist you with any queries.
+extremely bad service experience,Complaint,We apologize for the inconvenience caused. Your feedback has been recorded and will be addressed promptly.
+no one is responding to my queries,Complaint,We regret the inconvenience. Our team will look into this issue and get back to you shortly.
+app performance is very poor,Complaint,We sincerely apologize for your experience. Please provide more details so we can assist you better.
+still no update from support,Complaint,We regret the inconvenience. Our team will look into this issue and get back to you shortly.
+worst customer service ever,Complaint,We apologize for the inconvenience caused. Your feedback has been recorded and will be addressed promptly.
+i am very frustrated with this issue,Complaint,We sincerely apologize for your experience. Please provide more details so we can assist you better.
+service quality degraded a lot,Complaint,We regret the inconvenience. Our team will look into this issue and get back to you shortly.
+not getting any proper response,Complaint,We sincerely apologize for your experience. Please provide more details so we can assist you better.
+totally disappointed with your service,Complaint,We apologize for the inconvenience caused. Your feedback has been recorded and will be addressed promptly.
+problem still unresolved,Complaint,We regret the inconvenience. Our team will look into this issue and get back to you shortly.
+support team not helpful at all,Complaint,We sincerely apologize for your experience. Please provide more details so we can assist you better.
+this kind of service is unacceptable,Complaint,We apologize for the inconvenience caused. Your feedback has been recorded and will be addressed promptly.
+waiting for resolution since long time,Complaint,We regret the inconvenience. Our team will look into this issue and get back to you shortly.
+very poor experience with your app,Complaint,We sincerely apologize for your experience. Please provide more details so we can assist you better.
+need urgent resolution immediately,Complaint,We apologize for the inconvenience caused. Your feedback has been recorded and will be addressed promptly.
+why was I billed after cancellation?,Billing,We have reviewed your billing concern. Please allow 3–5 business days for adjustments to reflect in your account.
+my invoice shows extra tax amount,Billing,Your invoice reflects recent usage and applicable taxes. You can view a detailed breakdown in your billing dashboard.
+still waiting for refund status,Billing,Refunds are processed within 5–7 business days. Please check with your bank if the delay persists.
+unable to download invoice pdf,Billing,You can download your invoice anytime from the billing section of your account portal.
+duplicate charge on my account,Billing,We have reviewed your billing concern. Please allow 3–5 business days for adjustments to reflect in your account.
+update my billing info please,Billing,You can update your payment method securely under account settings in the billing section.
+billing amount looks wrong this month,Billing,Your invoice reflects recent usage and applicable taxes. You can view a detailed breakdown in your billing dashboard.
+stop auto payment immediately,Billing,You can update your payment method securely under account settings in the billing section.
+invoice details missing important info,Billing,You can download your invoice anytime from the billing section of your account portal.
+money deducted twice for subscription,Billing,We have reviewed your billing concern. Please allow 3–5 business days for adjustments to reflect in your account.
+why am I charged more than usual?,Billing,Your invoice reflects recent usage and applicable taxes. You can view a detailed breakdown in your billing dashboard.
+refund has not reached my bank,Billing,Refunds are processed within 5–7 business days. Please check with your bank if the delay persists.
+need invoice for reimbursement,Billing,You can download your invoice anytime from the billing section of your account portal.
+how to change payment option?,Billing,You can update your payment method securely under account settings in the billing section.
+billing discrepancy found in account,Billing,We have reviewed your billing concern. Please allow 3–5 business days for adjustments to reflect in your account.
+site is not opening at all,Technical,"Please clear your browser cache and cookies, then try again. If the issue persists, contact support."
+cannot login with correct credentials,Technical,Try resetting your password using the ‘Forgot Password’ option. Ensure correct credentials are used.
+seeing error 502 bad gateway,Technical,This appears to be a temporary server issue. Please try again after some time.
+app keeps crashing after login,Technical,We recommend reinstalling the application and ensuring your device meets the minimum requirements.
+browser shows blank page,Technical,"Please clear your browser cache and cookies, then try again. If the issue persists, contact support."
+password reset link expired quickly,Technical,Try resetting your password using the ‘Forgot Password’ option. Ensure correct credentials are used.
+is the system down currently?,Technical,This appears to be a temporary server issue. Please try again after some time.
+installation error on mobile device,Technical,We recommend reinstalling the application and ensuring your device meets the minimum requirements.
+dashboard widgets not loading,Technical,"Please clear your browser cache and cookies, then try again. If the issue persists, contact support."
+login failed multiple times,Technical,Try resetting your password using the ‘Forgot Password’ option. Ensure correct credentials are used.
+performance is very slow today,Technical,"Please clear your browser cache and cookies, then try again. If the issue persists, contact support."
+api not responding properly,Technical,This appears to be a temporary server issue. Please try again after some time.
+cannot upload attachments,Technical,We recommend reinstalling the application and ensuring your device meets the minimum requirements.
+session timeout happens too fast,Technical,Try resetting your password using the ‘Forgot Password’ option. Ensure correct credentials are used.
+white screen appears after login,Technical,"Please clear your browser cache and cookies, then try again. If the issue persists, contact support."
+what are your support hours?,General,Our support team is available 24/7 to assist you with any queries.
+how do I contact your team?,General,"You can reach us via chat, email, or phone through the support section on our website."
+please provide office location,General,Our headquarters details are available on the ‘Contact Us’ page of our website.
+is there an ios version of app?,General,"Yes, our mobile app is available on both Android and iOS platforms."
+how to register new account?,General,You can sign up easily by clicking on the ‘Register’ button and following the instructions.
+is your support available all day?,General,Our support team is available 24/7 to assist you with any queries.
+contact number for support?,General,"You can reach us via chat, email, or phone through the support section on our website."
+main office address details?,General,Our headquarters details are available on the ‘Contact Us’ page of our website.
+can I use your app on android?,General,"Yes, our mobile app is available on both Android and iOS platforms."
+how do I sign up?,General,You can sign up easily by clicking on the ‘Register’ button and following the instructions.
+support team email id?,General,"You can reach us via chat, email, or phone through the support section on our website."
+company headquarters location?,General,Our headquarters details are available on the ‘Contact Us’ page of our website.
+is mobile app free to use?,General,"Yes, our mobile app is available on both Android and iOS platforms."
+steps for account creation?,General,You can sign up easily by clicking on the ‘Register’ button and following the instructions.
+when is support available?,General,Our support team is available 24/7 to assist you with any queries.
+this is really bad service,Complaint,We apologize for the inconvenience caused. Your feedback has been recorded and will be addressed promptly.
+no help received from your side,Complaint,We regret the inconvenience. Our team will look into this issue and get back to you shortly.
+app experience is terrible,Complaint,We sincerely apologize for your experience. Please provide more details so we can assist you better.
+still no resolution provided,Complaint,We regret the inconvenience. Our team will look into this issue and get back to you shortly.
+very worst customer support,Complaint,We apologize for the inconvenience caused. Your feedback has been recorded and will be addressed promptly.
+i am totally frustrated now,Complaint,We sincerely apologize for your experience. Please provide more details so we can assist you better.
+service quality has dropped,Complaint,We regret the inconvenience. Our team will look into this issue and get back to you shortly.
+no proper communication from team,Complaint,We sincerely apologize for your experience. Please provide more details so we can assist you better.
+extremely disappointed,Complaint,We apologize for the inconvenience caused. Your feedback has been recorded and will be addressed promptly.
+issue not fixed for long time,Complaint,We regret the inconvenience. Our team will look into this issue and get back to you shortly.
+support agents not responding properly,Complaint,We sincerely apologize for your experience. Please provide more details so we can assist you better.
+unacceptable level of service,Complaint,We apologize for the inconvenience caused. Your feedback has been recorded and will be addressed promptly.
+waiting too long for solution,Complaint,We regret the inconvenience. Our team will look into this issue and get back to you shortly.
+very disappointing support system,Complaint,We sincerely apologize for your experience. Please provide more details so we can assist you better.
+please resolve this urgently,Complaint,We apologize for the inconvenience caused. Your feedback has been recorded and will be addressed promptly.

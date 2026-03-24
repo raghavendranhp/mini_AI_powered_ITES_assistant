@@ -1,0 +1,10 @@
+Customer Query: 
+"{query}"
+
+Ticket Category: 
+{category}
+
+Official Knowledge Base Solution: 
+"{kb_response}"
+
+Please draft the final, polite response to the customer. Ensure you follow all tone guidelines associated with the Ticket Category and rely strictly on the Official Knowledge Base Solution for your facts.
